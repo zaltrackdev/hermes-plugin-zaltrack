@@ -1,0 +1,28 @@
+name: zaltrack
+version: 1.0.0
+description: "Zalando prices for Hermes through the ZalTrack API: search five Zalando stores, read a product's price history, and keep a watchlist that checks prices on a schedule and emails on drops and restocks."
+author: ZalTrack
+license: MIT
+requires_hermes: ">=0.21.6"
+provides_tools:
+  - zaltrack_search_zalando
+  - zaltrack_price_history
+  - zaltrack_track_product
+  - zaltrack_list_tracked
+  - zaltrack_tracked_product
+  - zaltrack_update_tracking
+  - zaltrack_check_now
+  - zaltrack_stop_tracking
+  - zaltrack_account
+provides_hooks: []
+provides_middleware: []
+requires_env:
+  - name: ZALTRACK_API_KEY
+    description: ZalTrack API key
+    url: https://www.zaltrack.dev/app
+    secret: true
+config_schema:
+  api_key:
+    type: secret
+    env: ZALTRACK_API_KEY
+    label: ZalTrack API key
