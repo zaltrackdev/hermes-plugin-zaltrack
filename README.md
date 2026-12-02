@@ -90,7 +90,7 @@ When the product has no history yet, `zaltrack_track_product` starts one.
 
 ## What it does on your machine
 
-- **Network:** calls `https://www.zaltrack.dev/api/v1` only, with your `ZALTRACK_API_KEY`. Some calls use credits on your ZalTrack account.
+- **Network:** calls `https://www.zaltrack.dev/api/v1` only, with your `ZALTRACK_API_KEY`, and refuses a redirect to any other address, so the key never leaves that host. Some calls use credits on your ZalTrack account.
 - **Credentials:** reads the key only through Hermes's secret scope. It stores nothing.
 - **Nothing else:** no files written, no processes started, no telemetry, no self-update. Standard library only, no dependencies.
 
